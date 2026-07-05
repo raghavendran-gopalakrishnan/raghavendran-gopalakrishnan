@@ -10,7 +10,7 @@ I'm a Software Engineer focusing on the physics of distributed systems, backend 
 *   **Next-Gen Engineering:** Exploring Agentic AI systems and multi-agent communication frameworks
 *   **Libraries/Frameworks:** Brewing for reusable libraries
 
-All these @ [**ravocode**](https://github.com/ravocode)
+All these @ [**ravocode**](https://ravocode.github.io/)
 
 Currently building [**AvoOnce**](https://github.com/ravocode/AvoOnce), a zero-code robust framework-agnostic Idempotency handler for your Java REST APIs.
 
